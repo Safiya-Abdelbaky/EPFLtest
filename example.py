@@ -1,13 +1,13 @@
-wether=input("Enter the weather: ")
-temp=input("Enter the temp: ")
-if wether=="raining" and temp=="cold":
-    print("take an umbrella and a warm jacket")
-elif wether=="raining" and temp=="warm":
-    print("take an umbrella and a t-shirt")
-elif wether=="sunny" and temp=="cold":
-    print("take sunglasses and a warm jacket")    
-elif wether=="sunny" and temp=="warm":
-    print("take sunglasses and a t-shirt")
-else:
-    print("stay home!")    
+songs=["Rhiannon","Gloria","Mickey","walada"]
+songs.sort()
+print(songs[0])
+print(songs[1])
+print(songs[2])
+print(songs[3])
 
+songs.append("wendjak")
+size=len (songs)
+print("There are " +str(size)+ " songs in the array")
+songs.pop(2)
+print(songs)
+print(len(songs))
